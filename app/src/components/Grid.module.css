@@ -1,0 +1,75 @@
+.gridContainer {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr; /* Left column wider than right column (use 1fr 1fr for equal width) */
+  grid-template-rows: repeat(2, 220px); /* 2 rows in the second column */
+  gap: .1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  /* padding: 0 1.5rem; */
+}
+
+.card {
+  position: relative;
+  
+  padding: 1.5rem;
+  background-color: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* First column spans across both rows of the second column */
+.leftColumn {
+  grid-row: span 2;
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: #ffffff;
+}
+
+/* Second column items automatically fill Row 1 and Row 2 */
+.rightTop {
+  background-color: #ffffff;
+  color: #111827;
+}
+
+.rightBottom {
+  background-color: #ffffff;
+  color: #111827;
+}
+
+.title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+}
+
+.text {
+  font-size: 0.95rem;
+  margin: 0;
+  opacity: 0.85;
+}
+
+/* Responsive: Stack into 1 column on mobile devices */
+@media (max-width: 768px) {
+  .gridContainer {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .leftColumn {
+    grid-row: span 1;
+    min-height: 260px;
+  }
+
+  .rightTop,
+  .rightBottom {
+    min-height: 180px;
+  }
+}

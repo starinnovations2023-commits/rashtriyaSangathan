@@ -1,5 +1,9 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Navbar from "./src/components/Navbar/Navbar";
+import Footer from "./src/components/Footer";
+import WhatsAppButton from "./src/components/WhatsAppButton/WhatsAppButton";
+import { LanguageProvider } from "./src/LanguageCOntext";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -19,7 +23,24 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body>{children}</body>
+    
+      <body style={{
+        backgroundImage: "url('/tricolor.png')",
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        backgroundRepeat: 'no-repeat',
+        height:'120%',
+        width: '100%',
+      }}>
+      <LanguageProvider/>
+      <Navbar/>
+      <main>{children}</main>
+      <Footer/>
+      <WhatsAppButton
+      phoneNumber="919981093246"
+          message="Hi! I have a question about your website."
+          />
+      </body>
     </html>
   );
 }

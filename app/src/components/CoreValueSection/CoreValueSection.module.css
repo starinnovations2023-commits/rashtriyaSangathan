@@ -1,0 +1,46 @@
+.valuesSection {
+  background: transparent;
+    /* background-color: #f8fafc; */
+  padding: 4.5rem 1.5rem;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.valuesInner {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.centeredHeader {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 3rem auto;
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.valueCard {
+  background: #f8f6f6 .09;
+  padding: 2rem;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.valueTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #eb5a25;
+  margin: 0 0 0.65rem 0;
+}
+
+.valueText {
+  font-size: 0.98rem;
+  color: #4b5563;
+  line-height: 1.6;
+  margin: 0;
+}

@@ -1,0 +1,66 @@
+.container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 3.5rem 2rem;
+  background: transparent;
+  /* background: linear-gradient(145deg, #eb7425, #f0c5a4); */
+  /* border: 1px solid rgba(255, 255, 255, 0.1); */
+  text-align: center;
+  color: #de0808;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.heading {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin: 0 0 1rem 0;
+  letter-spacing: -0.5px;
+}
+
+.description {
+  font-size: 1.1rem;
+  color: #e6510c;
+  max-width: 600px;
+  margin: 0 auto 2.25rem auto;
+  line-height: 1.6;
+}
+
+/* Glowing Link Button */
+.glowButton {
+  display: inline-block;
+  padding: 0.9rem 2.25rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 9999px; /* Pill shape */
+  background: linear-gradient(90deg, #f33524, #f6a15c);
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.6), 0 0 40px rgba(245, 221, 83, 0.35);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.glowButton:hover {
+  transform: translateY(-2px) scale(1.03);
+  filter: brightness(1.1);
+  box-shadow: 0 0 28px rgba(59, 130, 246, 0.9), 0 0 55px rgba(139, 92, 246, 0.65);
+}
+
+.glowButton:active {
+  transform: translateY(0) scale(0.99);
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .container {
+    margin: 2rem 1rem;
+    padding: 2.5rem 1.5rem;
+  }
+
+  .heading {
+    font-size: 1.75rem;
+  }
+
+  .description {
+    font-size: 1rem;
+  }
+}
